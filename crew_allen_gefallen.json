@@ -4872,7 +4872,7 @@
         "B": {
           "name": "Anatol",
           "type": "dia",
-          "mic": "6060"
+          "mic": "6061"
         },
         "C": {
           "name": "Corp Psychologist ",
@@ -4951,31 +4951,31 @@
       "nurton": ""
     },
     "54": {
-      "intExt": "",
-      "place": "",
-      "time": "",
+      "intExt": "INT.",
+      "place": "CONSULTATION HALLWAY & TRISTAN'S OFFICE",
+      "time": "Day",
       "notes": "",
-      "description": "",
+      "description": "Tristan enthusiastically takes Anatol in his arms and pulls him over the Hallway to his office. They talk about what happened in the interview and how Anatol got the job. Anatol laughs along, Tristan cheerfully slaps him on the shoulder and pulls him towards the meeting rooms. Anatol, energized. Anatol says he's start work and Tristan says he needs slides for Hamburg, this pricks up Anatols ears. Tristan's colleague Melli (late 20s) appears behind them with a coffee cup. Flirtatious banter between Tristan and her. Then she goes to a colleague's office, passing an artificial indoor garden with exotic plants. Tristan watches her go and whispers in Anatol's ear that he would have loved to sleep with her, but he's engaged now.",
       "tx": {
         "A": {
           "name": "Boom",
           "type": "boom",
-          "mic": ""
+          "mic": "MK41"
         },
         "B": {
-          "name": "",
+          "name": "Anatol",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "C": {
-          "name": "",
+          "name": "Tristan",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "D": {
-          "name": "",
+          "name": "Meli",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "E": {
           "name": "",
@@ -5044,11 +5044,11 @@
       "nurton": ""
     },
     "55": {
-      "intExt": "",
-      "place": "",
-      "time": "",
+      "intExt": "INT.",
+      "place": "MEETING ROOM",
+      "time": "Day",
       "notes": "",
-      "description": "",
+      "description": "Tristan and several colleagues are sitting at a conference table. Anatol has his laptop open to take notes. Tristan is leading the conversation. ",
       "tx": {
         "A": {
           "name": "Boom",
@@ -5056,24 +5056,24 @@
           "mic": ""
         },
         "B": {
-          "name": "",
+          "name": "Anatol",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "C": {
-          "name": "",
+          "name": "Tristan",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "D": {
-          "name": "",
+          "name": "Meli",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "E": {
-          "name": "",
+          "name": "Constantin",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "F": {
           "name": "",
