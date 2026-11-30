@@ -4676,42 +4676,42 @@
       "place": "",
       "time": "",
       "notes": "",
-      "description": "",
+      "description": "Theresa and Anatol in a hurry on their way to Tristan's Engagement party, they go quickly, with familiar sibling- In conversation, Anatol excitedly, in a flurry of words: They hurriedly get off the tram, Anatol continues talking. They hurriedly get off the tram, Anatol continues talking. They walk quickly down Kallingers' street. ",
       "tx": {
         "A": {
           "name": "Boom",
           "type": "boom",
-          "mic": ""
+          "mic": "MK41"
         },
         "B": {
-          "name": "",
+          "name": "Anatol",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "C": {
-          "name": "",
+          "name": "Theresa",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "D": {
           "name": "",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "E": {
           "name": "",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "F": {
           "name": "",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "G": {
           "name": "",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "H": {
           "name": "",
@@ -4761,7 +4761,7 @@
           "status": "upcoming"
         }
       ],
-      "problems": "",
+      "problems": "Scene starts on tram - watch for boom shadows and glass reflections. ",
       "nurton": ""
     },
     "52": {
