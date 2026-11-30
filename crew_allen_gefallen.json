@@ -5139,39 +5139,39 @@
     "56": {
       "intExt": "INT.",
       "place": "CAR",
-      "time": "",
+      "time": "Day",
       "notes": "",
-      "description": "",
+      "description": "Anatol and Tristan are on Ring 2, heading from Hamburg Airport towards the trade fair grounds. Anatol is driving, Tristan is in the passenger seat with his laptop on his lap. Soft techno music is playing. Tristan is practicing his presentation for the future congress, Anatol listens, and then they discuss Rosseau.  Anatol is trying to push for them to start the podcast soon, Tristan changes the subject and asks if Anatol thought Stefanie's painting was cringe. Anatol says no. Tristan apologises generally for what is happening with Anatol's dad. Anatol changes the subject. Anatol says he plans to meet Alina, Tristan jokingly asks if he has a date. \n\nTristan pushes him a little too hard, but in a conspiratorial, brotherly way. Anatol laughs. A moment of connection. Tristan turns up the heat… The song “Großer Bruder” by Zlatko & Jürgen, a Bravo Hits hit, is playing loudly. A truly relaxed and close atmosphere; they sing together: ...we understand each other perfectly... / We're already a strong team, that only happens once in a lifetime... / You're my BIG BROTHER, you're always there, / BIG BROTHER and a friend for life...\nThey laugh, Anatol sings along fervently. Tristan turns the volume down:\n\n",
       "tx": {
         "A": {
-          "name": "Boom",
-          "type": "boom",
-          "mic": ""
+          "name": "Boom 1",
+          "type": "plant",
+          "mic": "MK41"
         },
         "B": {
-          "name": "",
-          "type": "dia",
-          "mic": ""
+          "name": "Boom 2",
+          "type": "plant",
+          "mic": "MK41"
         },
         "C": {
-          "name": "",
+          "name": "Anatol",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "D": {
-          "name": "",
+          "name": "Tristan",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "E": {
-          "name": "",
-          "type": "dia",
-          "mic": ""
+          "name": "Driver OH",
+          "type": "plant",
+          "mic": "6060"
         },
         "F": {
-          "name": "",
-          "type": "dia",
-          "mic": ""
+          "name": "Passenger OH",
+          "type": "plant",
+          "mic": "6060"
         },
         "G": {
           "name": "",
@@ -5226,7 +5226,7 @@
           "status": "upcoming"
         }
       ],
-      "problems": "",
+      "problems": "Singing along to song. song should be as quiet as possible if not off entirely. ",
       "nurton": ""
     },
     "57": {
