@@ -4672,11 +4672,11 @@
       "nurton": "NT Dia first line shouting from distance (if required). \nNT Parents argument."
     },
     "51": {
-      "intExt": "",
-      "place": "",
-      "time": "",
+      "intExt": "INT./EXT.",
+      "place": "STOP/TRAM/STREET",
+      "time": "Day",
       "notes": "",
-      "description": "Theresa and Anatol in a hurry on their way to Tristan's Engagement party, they go quickly, with familiar sibling- In conversation, Anatol excitedly, in a flurry of words: They hurriedly get off the tram, Anatol continues talking. They hurriedly get off the tram, Anatol continues talking. They walk quickly down Kallingers' street. ",
+      "description": "Theresa and Anatol in a hurry on their way to Tristan's Engagement party, they go quickly, with familiar sibling- In conversation, Anatol excitedly, in a flurry of words: They hurriedly get off the tram, Anatol continues talking. They hurriedly get off the tram, Anatol continues talking. They walk quickly down Kallingers' street. They have arrived at the Kallinger villa and are ringing the doorbell. As they are talking, Theresa casually mentions their parents are broke. This shocks Anatol. Anatol wants to react, but has no time to process it, because Aunt Stefanie opens the door, cheerfully and has one line. ",
       "tx": {
         "A": {
           "name": "Boom",
@@ -4694,7 +4694,7 @@
           "mic": "6061"
         },
         "D": {
-          "name": "",
+          "name": "Stefanie",
           "type": "dia",
           "mic": "6060"
         },
@@ -4765,46 +4765,46 @@
       "nurton": ""
     },
     "52": {
-      "intExt": "",
-      "place": "",
-      "time": "",
+      "intExt": "INT.",
+      "place": "KALLINGER LIVING ROOM",
+      "time": "Evening",
       "notes": "",
-      "description": "",
+      "description": "A little later: Anatol and Theresa are walking around the elegant Kallinger living room, serving champagne to the guests, where Aunt Stefanie is giving a cheerful speech. The whole family is gathered: Karl, the grandmother, Tristan's fiancée ANN-CHRISTIN, her parents RIEKE and THORSTEN, a merchant couple in their mid-60s. Stefanie leans against the grand piano during her speech; the piano, which recently belonged to the Baumgarths, is now prominently placed. Anatol notices this as he plays it. He watches his parents trying to put on a brave face. Meanwhile:",
       "tx": {
         "A": {
           "name": "Boom",
           "type": "boom",
-          "mic": ""
+          "mic": "MK41"
         },
         "B": {
-          "name": "",
+          "name": "Anatol",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "C": {
-          "name": "",
+          "name": "Theresa",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "D": {
-          "name": "",
+          "name": "Stefanie",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "E": {
           "name": "",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "F": {
           "name": "",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "G": {
           "name": "",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "H": {
           "name": "",
