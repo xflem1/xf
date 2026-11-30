@@ -4768,7 +4768,7 @@
       "intExt": "INT.",
       "place": "KALLINGER LIVING ROOM",
       "time": "Evening",
-      "notes": "",
+      "notes": "Very long scene. likely shot as T1 + T2. ",
       "description": "A little later: Anatol and Theresa are walking around the elegant Kallinger living room, serving champagne to the guests, where Aunt Stefanie is giving a cheerful speech. The whole family is gathered: Karl, the grandmother, Tristan's fiancée ANN-CHRISTIN, her parents RIEKE and THORSTEN, a merchant couple in their mid-60s. Stefanie leans against the grand piano during her speech; the piano, which recently belonged to the Baumgarths, is now prominently placed. Anatol notices this as he plays it. He watches his parents trying to put on a brave face. Meanwhile:",
       "tx": {
         "A": {
@@ -4802,12 +4802,12 @@
           "mic": "6060"
         },
         "G": {
-          "name": "Herbert",
+          "name": "Herbert / Ann Christian",
           "type": "dia",
           "mic": "6060"
         },
         "H": {
-          "name": "",
+          "name": "Tristan",
           "type": "dia",
           "mic": ""
         }
@@ -4854,7 +4854,7 @@
           "status": "upcoming"
         }
       ],
-      "problems": "",
+      "problems": "Short 1 lav. Ann Christian only has one sentence, and can likely take a sender from someone who is in the earlier half of the scene. ",
       "nurton": ""
     },
     "53": {
