@@ -5140,8 +5140,8 @@
       "intExt": "INT.",
       "place": "CAR",
       "time": "Day",
-      "notes": "",
-      "description": "Anatol and Tristan are on Ring 2, heading from Hamburg Airport towards the trade fair grounds. Anatol is driving, Tristan is in the passenger seat with his laptop on his lap. Soft techno music is playing. Tristan is practicing his presentation for the future congress, Anatol listens, and then they discuss Rosseau.  Anatol is trying to push for them to start the podcast soon, Tristan changes the subject and asks if Anatol thought Stefanie's painting was cringe. Anatol says no. Tristan apologises generally for what is happening with Anatol's dad. Anatol changes the subject. Anatol says he plans to meet Alina, Tristan jokingly asks if he has a date. \n\nTristan pushes him a little too hard, but in a conspiratorial, brotherly way. Anatol laughs. A moment of connection. Tristan turns up the heat… The song “Großer Bruder” by Zlatko & Jürgen, a Bravo Hits hit, is playing loudly. A truly relaxed and close atmosphere; they sing together: ...we understand each other perfectly... / We're already a strong team, that only happens once in a lifetime... / You're my BIG BROTHER, you're always there, / BIG BROTHER and a friend for life...\nThey laugh, Anatol sings along fervently. Tristan turns the volume down:\n\n",
+      "notes": "Be ready for music and loud yelling. ",
+      "description": "Anatol and Tristan are on Ring 2, heading from Hamburg Airport towards the trade fair grounds. Anatol is driving, Tristan is in the passenger seat with his laptop on his lap. Soft techno music is playing. Tristan is practicing his presentation for the future congress, Anatol listens, and then they discuss Rosseau.  Anatol is trying to push for them to start the podcast soon, Tristan changes the subject and asks if Anatol thought Stefanie's painting was cringe. Anatol says no. Tristan apologises generally for what is happening with Anatol's dad. Anatol changes the subject. Anatol says he plans to meet Alina, Tristan jokingly asks if he has a date. \n\nTristan pushes him a little too hard, but in a conspiratorial, brotherly way. Anatol laughs. A moment of connection. Tristan turns up the heat… The song “Großer Bruder” by Zlatko & Jürgen, a Bravo Hits hit, is playing loudly. A truly relaxed and close atmosphere; they sing together: ...we understand each other perfectly... / We're already a strong team, that only happens once in a lifetime... / You're my BIG BROTHER, you're always there, / BIG BROTHER and a friend for life...\nThey laugh, Anatol sings along fervently. Tristan turns the volume down:\n\nThey start to argue about who wrote the songs in their band when they were young. This spirals into an argument. Anatol misses a turn and Tristan yells at him to go left. Anatol jerks the steering wheel over, tries to catch the exit, swerves, it's much too late, he almost drives into a truck that honks loudly at him. Tristan updates Google Maps, where a traffic jam is announced on the new route.Tristan looks charged at Anatol, who is nervously trying to concentrate on the traffic, tense, angry at himself.",
       "tx": {
         "A": {
           "name": "Boom 1",
@@ -5227,49 +5227,49 @@
         }
       ],
       "problems": "Singing along to song. song should be as quiet as possible if not off entirely. ",
-      "nurton": ""
+      "nurton": "signing song"
     },
     "57": {
-      "intExt": "",
-      "place": "",
-      "time": "",
-      "notes": "",
-      "description": "",
+      "intExt": "INT.",
+      "place": "Car",
+      "time": "Day",
+      "notes": "Prepare for lots of loud yelling.\nDriver has one line - who will say this?\nT2 will be shot on location. ",
+      "description": "They are approaching Hamburg's city center. Rush hour, heavy traffic, they are making slow progress. Tristan is nervously on the phone with an organizer of the conference, trying not to let her see the time pressure. He hangs up. He's seething. He's swearing audibly and Anatol is trying to apologise. Tristan says they need to talk about the podcast in an uncomfortable manner, Anatol says he can't because he is meeting Alina. Tristan says he'd also like to do nice things but doesn't have time due to his responsibilities, Anatol tries to deescalate. Tristan goes on a rant about how much his family has done for his family, specifically them helping out his dad, and Anatol ruining the job opportunity Stefanie got for him. Anatol misses another turn, triggering Tristan even further into madness, he's swearing about how he's meant to be on stage in 10 minutes. Anatol slows down, glances nervously in the rearview mirror. \n\nAnatol frantically tries to turn around in the narrow street. A car is coming towards them: they've entered a one-way street. A line of cars forms in front of them. Wild honking; they can't get out of the street. He wants to pull onto the sidewalk to let another car pass, but the driver stops and gestures angrily. Tristan gets increasingly angry. Anatol tries to ignore him and rolls down the window to explain his maneuver to the driver while Tristan is yelling at him. \n\nHe drives further up, is already half on the curb, the woman leans out of her window and insists angrily, gripped by her own righteousness: she yells at Anatol. Anatol, amidst a cacophony of honking horns, impulsively jumps out of the car, which is now half on the sidewalk, and strides angrily toward her car. Tristan watches the scene unfold, stunned. Anatol yells at the woman, shouting out his anger at Tristan. The driver locks the door and shakes her head vigorously.\n\n\n\nTristan also gets out, while the other cars begin to push past them, and wants to get Anatol back into the car:Tristan wants to get in on the driver's side – but Anatol blocks his way. Tristan tries to push him away, Anatol pushes back, shoves him away: They argue about who will drive. Anatol quickly gets in, slams the door shut, and locks it. Anatol shouts through the closed windshield: Meanwhile, he repeatedly bangs on the steering wheel and honks the horn. Tristan stares at him in disbelief and gives him the middle finger. Anatol yanks open the door, gets out, and aggressively approaches Tristan. They have an intense 1 page argument where everything pours out.\n\nThey stare at each other. Tristan then snatches the car key from his hand, gets into the car, and slams the door. Anatol stops, watching him, out of breath from his outburst. Tristan suddenly starts driving, accelerates in reverse, doesn't look in the rearview mirror -– and crashes with full force into a car that is coming towards him.",
       "tx": {
         "A": {
-          "name": "Boom",
-          "type": "boom",
-          "mic": ""
+          "name": "Boom 1",
+          "type": "plant",
+          "mic": "MK41"
         },
         "B": {
-          "name": "",
-          "type": "dia",
-          "mic": ""
+          "name": "Boom 2",
+          "type": "plant",
+          "mic": "MK41"
         },
         "C": {
-          "name": "",
+          "name": "Anatol",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "D": {
-          "name": "",
+          "name": "Tristan",
           "type": "dia",
-          "mic": ""
+          "mic": "6061"
         },
         "E": {
-          "name": "",
-          "type": "dia",
-          "mic": ""
+          "name": "Driver OH",
+          "type": "plant",
+          "mic": "6060"
         },
         "F": {
-          "name": "",
-          "type": "dia",
-          "mic": ""
+          "name": "Passenger OH",
+          "type": "plant",
+          "mic": "6060"
         },
         "G": {
-          "name": "",
+          "name": "Driver (reference)",
           "type": "dia",
-          "mic": ""
+          "mic": "6060"
         },
         "H": {
           "name": "",
